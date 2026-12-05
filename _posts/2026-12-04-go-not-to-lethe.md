@@ -2,7 +2,8 @@
 layout: post
 title: "Go not to Lethe"
 date: 2026-12-04 21:00:00 -0500
-tags: [essays, winter, melancholy, keats, advent, leisure, technology, work, our-lady]
+categories: Essays
+tags: [winter, melancholy, keats, advent, leisure, technology, work, our-lady]
 ---
 
 The paleness of dead flesh, drained of vibrant hues and flushes of pillowy pomp. The soul sits at a fork in the road. On the left is the turning inwards, which is numbness of sense, and on the right is the calliope kaleidoscope of richer experience. The one takes a remedy against the medicine, while the other takes the medicine as its remedy.
