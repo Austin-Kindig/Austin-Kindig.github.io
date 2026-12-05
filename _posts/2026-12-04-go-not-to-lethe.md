@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Go not to Lethe"
-date: 2026-12-04
+date: 2026-12-04 21:00:00 -0500
 tags: [essays, winter, melancholy, keats, advent, leisure, technology, work, our-lady]
 ---
 
