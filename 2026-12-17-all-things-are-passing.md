@@ -1,0 +1,43 @@
+---
+layout: post
+title: "All Things Are Passing"
+date: 2026-12-17 22:49:00 -0500
+categories: essays
+tags: [technology, AI, liturgy, Latin Mass, tradition, fortitude]
+---
+
+*A response to Matthew Hunt's Advent reflection for Homeschool Connections, on finding solid ground in a time of rapid change.*
+
+Matthew Hunt's ["Spirituality in the Age of Technology"](https://homeschoolconnections.com/spirituality-in-the-age-of-technology/) rightly observes that the pace of change can wear on us, and he finds in the "Traditional Latin Mass" a firm footing against it. The Mass is a good anchor, but better anchors do not fix the rocking of the boat. What is lacking is the negative capacity to stand in uncertainty without running for shelter, and a liturgy, however beautiful, treats that wound without curing it.
+
+## The Death of the Obsolete Man
+
+To be sure, there was a certain enjoyment of stability in ages past in terms of technological stratification. We were happy with the handwritten codex for over 1,000 years before Gutenberg, but now we see an upending of ever more primitive technologies. This is a loss of self in some regard, as the tools one uses are necessarily integrated into one's being. The upending amounts in some sense to the social death and irrelevance of the person who had integrated himself into the status quo. It is the foundation for "back in my day" and "we got along just fine." The aversion is to the death the technology represents more than to the technology itself, since most technologies imply the obsolescence of others.
+
+Even something like AI, so trendy and tickling to our sci-fi imaginations, is in its mechanism little more than dumping a gas tank on the fire that was early computation and the perceptron. Its effect is another matter. It reaches into nearly every kind of work done in words, and so it unseats more of us at once. The reaction has been chaos: "will we lose our jobs," "maybe there's demons in there," "the gub'ment is going to control us," "we don't even know how it works." Some of these are much more fanciful than reality will tend to demonstrate. The last is simply true. But the panic over not knowing is itself the failure, and all of these sentiments betray the fact that AI represents the death of the pre-AI man. Can you die and be reborn? Stressful.
+
+Still, this draining process must be undergone. We live in a time of many pleasures and comforts, and the invigorating polar plunge that is challenge is more muted and less frequent than in ages past, I think. It is therefore more important both to accept it when it comes and to willfully elect to undergo it. The solution is to be steeled rather than to hide under the shelter of a moment. Fortitude lies more in standing than in striking, in bearing what comes without flinching from it.
+
+## Anchor, Chain, and Vessel
+
+Here Mr. Hunt's remedy falls short. He frames the parish as the affordable, recurring version of the trip to Japan that cured a burned-out YouTuber, something routine and local to retreat to. A recurring vacation is still a vacation. Mr. Hunt would reasonably answer that the Mass forms him, that a liturgy to which his preferences must conform has been medicinal. But to be trained in submitting to what doesn't change is not to be trained in bearing what does. Fortitude toward change must be exercised against change. The liturgical experience of the Mass is not a panacea for life's problems.
+
+The smells and bells cannot save us. We may encounter a richness, a depth of experience, and a beauty that is transcendent, but these alone do not have durability within the imagination and memory of man. The anchor is Christ, who is the same at every altar, and he holds whatever the trappings around him. But the chain itself is important, and the rectitude of the vessel is important. Grace does not destroy nature but perfects it, and what it finds weak it does not make strong without us. Better anchors do not fix the rocking of the boat.
+
+Rather, it is the vigor that is lacking, the weakness of constitution, and the unsteadiness of virtue. These are harder propositions and more daunting because they require the determination and patience to overcome. Habits are only unmade by contrary acts, done again and again. Mr. Hunt more charitably allows that any reverent Mass will do, but the solution is not just "go to a reverent Mass," and still less the traditionalist's "just go to a Latin Mass," because both reduce the problem to a pill to be popped.
+
+## Anti-Traditionalism
+
+There is a further problem. Mr. Hunt rightly names the expectation of choice as a sickness of the age, and he cures it by choosing. Many traditionalists have intentionally chosen a particular parish for its corresponding liturgical expression. I have done so myself, for my family and for myself. This is the fundamental choice, and it bears concordance with the choice-ism of the Novus Ordo world. The Novus accepts it openly; the trad does so quietly. In choosing the liturgy, we have kneecapped the very conformity Mr. Hunt prizes, because a rite selected to suit us cannot conform us, really. I count my own choice a fault in judgment that has rendered a happy accident. My children, especially the younger ones, did not choose it. For them it is simply what was given, and so they enjoy an authentic tradition in a way I cannot. What was a project for the father may become a patrimony for the son, and that is how tradition has begun again in my life.
+
+Additionally, what we have chosen is not quite what we think it is. The Latin Mass as it is kept today is less a living tradition than a preserved snapshot of one. Before Trent the Latin West prayed in a great many voices: Sarum in England, the Ambrosian rite in Milan, the Mozarabic in Toledo, the uses of Lyon and Braga, of the Dominicans and the Carthusians, and diocesan missals like that of Paris, which kept its own differences through edition after edition. Even Pius V, in standardizing the Roman Missal, spared any rite of two hundred years' standing. Most of that variety has since withered, and what the movement keeps is one use, frozen at 1962. If the Latin Mass is to be truly traditional, it must be allowed to grow again: to take on local custom, to drift with the people who pray it, to gather the small corruptions every living thing carries, and to be pruned in time by the Church. A preserved specimen does none of these.
+
+Around it we have built a museum church. We have tended to calcify our understanding and expression of our religion for the sake of simplification and homogeneity: the same books, the same clothes, the same chants. It is a mechanical and inorganic approach to religion. The admixture of folk practice, regional variation, local custom, and even a share of imperfection, stretched across the long time of the Church's life, is expressive of a variegated tree in full bloom. We would rather have a pruned stick with one fruit and one leaf. As the saying goes, tradition is the preservation of fire and not the worship of ashes, and the modern traditionalist movement appears set on protecting ashes. This is the same root, I'd argue, as the inability to cope with the changes of the times. It represents a lack of negative capacity and an inability to conceive of the truly sublime. Mr. Hunt's Tenebrae, standing before Allegri's Miserere in a language he did not understand, is a true taste of that greater sublimity. But the museum church tends to tame such moments into the expected, and our vague notion of the sublime comes to sit within the boundaries of a box, which is campy and comfy.
+
+## What Is Handed On
+
+But the deeper fault is ours, and this is our anti-traditionalism. Rather than passing on what was given us by our forebears, we would rather take on as our project what we imagine ought to have been our patrimony. The former is a burden to be borne, the latter a pet project. The former is a terrible encounter with eternity, the latter a mundane, albeit fanciful, encounter with ourselves.
+
+Mr. Hunt imagines himself at eighty and concludes that the Mass of his old age will still be the Mass of his youth. In what matters it will be, because Christ is the same at every altar. But the forms around him had better not hold still, and they never have. Tools will be made and unmade, and the selves we built around them will go with them. A living rite will grow as living things do, slowly, by accretion and pruning across generations, beyond the reach of both committee and curator. To be steeled is to be able to let these things pass without being undone by their passing.
+
+Embrace the change, because all these things are passing.
