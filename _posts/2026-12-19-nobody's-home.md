@@ -72,7 +72,7 @@ Even our vocabulary shows the theft. *Economy*: the law or management of the hou
 
 Ask anyone today what economics means and he will probably say money, trade and commerce. The libertarian will talk about the Austrian school. The economist will talk about markets. Nobody will ever mention a house, unless perhaps to note its consumption. And that is the problem with the capitalist West in one sentence: we reduced the economy to its commercial (i.e., least important) part and forgot the rest. We kept the household’s word and threw out the household.
 
-### Relationship and transaction
+## Relationship and transaction
 
 The clearest way to see the break is to ask of any good thing: is it a relationship or a transaction?
 
